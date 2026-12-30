@@ -64,11 +64,7 @@ h1 .accent{background:linear-gradient(100deg,var(--blue),var(--sky));-webkit-bac
 .logo-word{margin-top:18px;text-align:center;line-height:1.15}
 .logo-word .lw-name{font-weight:900;letter-spacing:.22em;color:var(--blue);font-size:clamp(1.5rem,5vw,2.1rem)}
 .logo-word .lw-sub{letter-spacing:.6em;color:var(--grey);font-weight:800;font-size:.8rem;margin-top:4px}
-.ring{width:min(430px,88vw);aspect-ratio:1;border-radius:50%;position:relative;
-  background:conic-gradient(from 210deg,#8a95a1 0deg,#8a95a1 70deg,#29abe2 120deg,#00a3c8 190deg,#0067b1 260deg,#8a95a1 330deg,#8a95a1 360deg);
-  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));
-          mask:radial-gradient(farthest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));
-  animation:spin 8s linear infinite}
+.ring{width:min(430px,88vw);aspect-ratio:1;position:relative;animation:spin 8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .hero-logo{position:absolute;width:min(200px,40vw);filter:drop-shadow(0 22px 34px rgba(0,80,130,.18))}
 /* Sections */
@@ -198,7 +194,7 @@ footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <div style="position:relative;display:grid;place-items:center"><div class="ring"></div><img class="hero-logo" src="logo-buildings.png" alt=""></div>
+        <div style="position:relative;display:grid;place-items:center"><svg class="ring" viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M38 162 A82 82 0 1 1 162 38" stroke="#8a95a1" stroke-width="7" stroke-linecap="round"/><path d="M172 52 A82 82 0 0 1 52 172" stroke="#00a3c8" stroke-width="7" stroke-linecap="round"/><path d="M52 172 A82 82 0 0 0 96 181" stroke="#0067b1" stroke-width="7" stroke-linecap="round"/></svg><img class="hero-logo" src="logo-buildings.png" alt=""></div>
         <div class="logo-word"><div class="lw-name">ADANES SARL</div><div class="lw-sub">DECOR</div></div>
       </div>
     </div>
