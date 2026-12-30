@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADANES SARL — البناء، التهيئة والعزل المائي</title>
+<meta name="description" content="ADANES SARL — شركة متخصصة في البناء والتهيئة الداخلية والعزل المائي والألمنيوم والزجاج والصباغة والتشطيبات. فضاءات استثنائية تشبهكم.">
+<meta property="og:title" content="ADANES SARL">
+<meta property="og:description" content="Construction, aménagement et étanchéité — Des espaces d'exception qui vous ressemblent.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.png">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"ADANES SARL","email":"adanes.decor@gmail.com","telephone":"+212607913493","sameAs":["https://www.instagram.com/adanes_sarl"],"areaServed":"MA","description":"Construction, aménagement intérieur, étanchéité, aluminium et vitrage, peinture et finitions."}
+</script>
+<style>
+:root{
+  --blue:#0067b1; --blue-dark:#07304d; --sky:#29abe2; --cyan:#00a3c8;
+  --grey:#8a95a1; --bg:#f4f8fb; --card:#ffffff; --line:#dce8f1;
+  --text:#16324a; --muted:#5b7183; --radius:20px;
+  --shadow:0 18px 45px rgba(0,80,130,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo','Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.75;overflow-x:hidden}
+html[lang="fr"] body,html[lang="es"] body{font-family:'Inter','Cairo',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;margin-inline-end:auto}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand .name{font-weight:900;letter-spacing:.14em;color:var(--blue);font-size:1.25rem;line-height:1.1}
+.brand .sub{letter-spacing:.55em;color:var(--grey);font-size:.68rem;font-weight:700}
+nav.links{display:flex;gap:24px;font-weight:700;font-size:.95rem}
+nav.links a:hover{color:var(--blue)}
+.langs{display:flex;gap:6px}
+.langs button{border:1.5px solid var(--line);background:#fff;color:var(--muted);font:inherit;font-weight:800;font-size:.82rem;padding:5px 13px;border-radius:999px;cursor:pointer;transition:.2s}
+.langs button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(120deg,var(--blue),var(--cyan));color:#fff;font-weight:800;padding:13px 28px;border-radius:999px;border:none;cursor:pointer;font:inherit;box-shadow:0 12px 26px rgba(0,103,177,.28);transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(0,103,177,.34)}
+.btn.ghost{background:#fff;color:var(--blue);border:2px solid var(--blue);box-shadow:none}
+.btn.small{padding:9px 20px;font-size:.92rem}
+/* Hero */
+.hero{position:relative;padding:84px 0 96px;background:
+  radial-gradient(700px 420px at 85% -10%,rgba(41,171,226,.20),transparent 60%),
+  radial-gradient(600px 400px at 5% 110%,rgba(0,163,200,.14),transparent 60%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-weight:800;letter-spacing:.06em;font-size:.92rem}
+.eyebrow::before{content:"";width:38px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--grey),var(--cyan))}
+h1{font-size:clamp(2.3rem,5.2vw,3.7rem);line-height:1.22;font-weight:900;color:var(--blue-dark);margin:16px 0}
+h1 .accent{background:linear-gradient(100deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.13rem;color:var(--muted);max-width:56ch}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-points{display:flex;gap:26px;flex-wrap:wrap;margin-top:40px}
+.hero-points div{font-weight:800;color:var(--blue-dark);font-size:.96rem}
+.hero-points span{display:block;color:var(--muted);font-weight:600;font-size:.86rem}
+.hero-visual{position:relative;display:grid;place-items:center}
+.ring{width:min(430px,88vw);aspect-ratio:1;border-radius:50%;position:relative;
+  background:conic-gradient(from 210deg,var(--grey) 0 38%,transparent 38% 44%,var(--cyan) 44% 82%,transparent 82% 88%,var(--blue) 88% 100%);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));
+          mask:radial-gradient(farthest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));
+  animation:spin 46s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-logo{position:absolute;width:min(300px,62vw);filter:drop-shadow(0 22px 34px rgba(0,80,130,.18))}
+/* Sections */
+section{padding:88px 0}
+.sec-head{max-width:720px;margin-bottom:48px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow::before{display:none}
+h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:900;color:var(--blue-dark);line-height:1.3;margin:12px 0}
+.sec-head p{color:var(--muted)}
+/* Services */
+.services{background:#fff;border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:.25s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;background:linear-gradient(90deg,var(--grey),var(--blue),var(--sky));opacity:0;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card:hover::before{opacity:1}
+.icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(0,103,177,.12),rgba(41,171,226,.18));color:var(--blue);margin-bottom:18px}
+.icon svg{width:30px;height:30px}
+.card h3{font-size:1.18rem;font-weight:800;color:var(--blue-dark);margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem}
+/* About / why */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.about-visual{background:linear-gradient(150deg,var(--blue-dark),var(--blue) 55%,var(--cyan));border-radius:26px;padding:44px;color:#fff;position:relative;overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end}
+.about-visual::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;border:14px solid rgba(255,255,255,.16);top:-130px;inset-inline-end:-110px}
+.about-visual .big{font-size:1.7rem;font-weight:900;line-height:1.4;position:relative;z-index:1}
+.about-visual .small{opacity:.88;position:relative;z-index:1;margin-top:10px}
+.checks{list-style:none;display:grid;gap:16px;margin-top:26px}
+.checks li{display:flex;gap:13px;align-items:flex-start}
+.checks .tick{flex:none;width:27px;height:27px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:900;margin-top:3px}
+.checks b{color:var(--blue-dark)}
+.checks span{color:var(--muted)}
+/* Process */
+.process{background:linear-gradient(160deg,#eef6fc,#f8fcfe);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.step .num{font-size:2.1rem;font-weight:900;background:linear-gradient(100deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.step h3{margin:12px 0 6px;color:var(--blue-dark);font-size:1.05rem}
+.step p{color:var(--muted);font-size:.94rem}
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+.contact-line{display:flex;gap:15px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.contact-line:last-of-type{border-bottom:none}
+.contact-line .icon{width:48px;height:48px;margin:0;border-radius:14px;flex:none}
+.contact-line .icon svg{width:24px;height:24px}
+.contact-line small{display:block;color:var(--muted);font-weight:700}
+.contact-line a,.contact-line b{font-weight:800;color:var(--blue-dark);direction:ltr;unicode-bidi:embed}
+form.quote{display:grid;gap:15px}
+form.quote label{font-weight:800;color:var(--blue-dark);font-size:.94rem;display:grid;gap:7px}
+form.quote input,form.quote select,form.quote textarea{font:inherit;padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;background:#fbfdff;color:var(--text);width:100%}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 4px rgba(41,171,226,.16)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.form-note{color:var(--muted);font-size:.88rem}
+/* Footer */
+footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
+.foot{display:flex;gap:34px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.foot .brand .name{color:#fff}
+.foot a:hover{color:#fff}
+.foot-links{display:flex;gap:22px;font-weight:700;flex-wrap:wrap}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:20px;font-size:.88rem;color:#9dbfd4;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* WhatsApp float */
+.wa-float{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px rgba(0,0,0,.25);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:960px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  nav.links{display:none}
+  .hero{padding:56px 0 70px}
+  section{padding:64px 0}
+}
+@media(max-width:560px){
+  .grid,.steps,.form-row{grid-template-columns:1fr}
+  .brand .name{font-size:1.05rem}
+  .nav .btn{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="ADANES SARL">
+      <img src="logo.png" alt="ADANES SARL">
+      <span><span class="name">ADANES</span><br><span class="sub">SARL</span></span>
+    </a>
+    <nav class="links">
+      <a href="#services" data-i18n="nav_services"></a>
+      <a href="#about" data-i18n="nav_about"></a>
+      <a href="#process" data-i18n="nav_process"></a>
+      <a href="#contact" data-i18n="nav_contact"></a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ar">العربية</button>
+      <button type="button" data-lang="fr">Français</button>
+      <button type="button" data-lang="es">Español</button>
+    </div>
+    <a class="btn small" href="#contact" data-i18n="nav_quote"></a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" data-i18n="hero_eyebrow"></span>
+        <h1><span data-i18n="hero_title_1"></span> <span class="accent" data-i18n="hero_title_2"></span></h1>
+        <p class="lead" data-i18n="hero_lead"></p>
+        <div class="hero-cta">
+          <a class="btn" href="#contact" data-i18n="hero_cta1"></a>
+          <a class="btn ghost" href="#services" data-i18n="hero_cta2"></a>
+        </div>
+        <div class="hero-points">
+          <div><span data-i18n="point1_t"></span><span data-i18n="point1_d"></span></div>
+          <div><span data-i18n="point2_t"></span><span data-i18n="point2_d"></span></div>
+          <div><span data-i18n="point3_t"></span><span data-i18n="point3_d"></span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="ring"></div>
+        <img class="hero-logo" src="logo.png" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" data-i18n="services_eyebrow"></span>
+        <h2 data-i18n="services_title"></h2>
+        <p data-i18n="services_lead"></p>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
+          <h3 data-i18n="s1_t"></h3><p data-i18n="s1_d"></p>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v11"/><path d="M2 20h20M9 7V4h6v3M12 12v3"/></svg></div>
+          <h3 data-i18n="s2_t"></h3><p data-i18n="s2_d"></p>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
+          <h3 data-i18n="s3_t"></h3><p data-i18n="s3_d"></p>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></div>
+          <h3 data-i18n="s4_t"></h3><p data-i18n="s4_d"></p>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v5H4zM17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div>
+          <h3 data-i18n="s5_t"></h3><p data-i18n="s5_d"></p>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg></div>
+          <h3 data-i18n="s6_t"></h3><p data-i18n="s6_d"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-visual reveal">
+        <div class="big" data-i18n="about_big"></div>
+        <div class="small" data-i18n="about_small"></div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="about_eyebrow"></span>
+        <h2 data-i18n="about_title"></h2>
+        <p style="color:var(--muted)" data-i18n="about_lead"></p>
+        <ul class="checks">
+          <li><span class="tick">✓</span><div><b data-i18n="w1_t"></b><br><span data-i18n="w1_d"></span></div></li>
+          <li><span class="tick">✓</span><div><b data-i18n="w2_t"></b><br><span data-i18n="w2_d"></span></div></li>
+          <li><span class="tick">✓</span><div><b data-i18n="w3_t"></b><br><span data-i18n="w3_d"></span></div></li>
+          <li><span class="tick">✓</span><div><b data-i18n="w4_t"></b><br><span data-i18n="w4_d"></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" data-i18n="process_eyebrow"></span>
+        <h2 data-i18n="process_title"></h2>
+        <p data-i18n="process_lead"></p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="num">01</div><h3 data-i18n="p1_t"></h3><p data-i18n="p1_d"></p></div>
+        <div class="step reveal"><div class="num">02</div><h3 data-i18n="p2_t"></h3><p data-i18n="p2_d"></p></div>
+        <div class="step reveal"><div class="num">03</div><h3 data-i18n="p3_t"></h3><p data-i18n="p3_d"></p></div>
+        <div class="step reveal"><div class="num">04</div><h3 data-i18n="p4_t"></h3><p data-i18n="p4_d"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i18n="contact_eyebrow"></span>
+        <h2 data-i18n="contact_title"></h2>
+        <p data-i18n="contact_lead"></p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="contact-line">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div>
+            <div><small data-i18n="c_phone"></small><a href="tel:+212607913493">+212 607-913493</a></div>
+          </div>
+          <div class="contact-line">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <div><small data-i18n="c_email"></small><a href="mailto:adanes.decor@gmail.com">adanes.decor@gmail.com</a></div>
+          </div>
+          <div class="contact-line">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg></div>
+            <div><small>Instagram</small><a href="https://www.instagram.com/adanes_sarl" target="_blank" rel="noopener">@adanes_sarl</a></div>
+          </div>
+          <p style="margin-top:20px;color:var(--muted)" data-i18n="c_note"></p>
+          <a class="btn" style="margin-top:18px" href="https://wa.me/212607913493" target="_blank" rel="noopener" data-i18n="c_whatsapp"></a>
+        </div>
+
+        <form class="quote contact-card reveal" id="quoteForm">
+          <div class="form-row">
+            <label><span data-i18n="f_name"></span><input name="name" required data-i18n-ph="f_name_ph"></label>
+            <label><span data-i18n="f_phone"></span><input name="phone" type="tel" required data-i18n-ph="f_phone_ph"></label>
+          </div>
+          <div class="form-row">
+            <label><span data-i18n="f_service"></span>
+              <select name="service" id="serviceSelect"></select>
+            </label>
+            <label><span data-i18n="f_city"></span><input name="city" data-i18n-ph="f_city_ph"></label>
+          </div>
+          <label><span data-i18n="f_msg"></span><textarea name="message" rows="4" data-i18n-ph="f_msg_ph"></textarea></label>
+          <button class="btn" type="submit" data-i18n="f_send"></button>
+          <p class="form-note" data-i18n="f_note"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="ADANES SARL" style="background:#fff;border-radius:12px;padding:4px">
+        <span><span class="name">ADANES</span><br><span class="sub">SARL</span></span>
+      </a>
+      <div class="foot-links">
+        <a href="#services" data-i18n="nav_services"></a>
+        <a href="#about" data-i18n="nav_about"></a>
+        <a href="#process" data-i18n="nav_process"></a>
+        <a href="#contact" data-i18n="nav_contact"></a>
+        <a href="https://www.instagram.com/adanes_sarl" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="year"></span> ADANES SARL — <span data-i18n="rights"></span></span>
+      <span data-i18n="tagline"></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/212607913493" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm5.9 16.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .6-.2 1.2z"/></svg>
+</a>
+
+<script>
+const I18N = {
+ar: {
+  _title:"ADANES SARL — البناء، التهيئة والعزل المائي", _dir:"rtl",
+  nav_services:"خدماتنا", nav_about:"من نحن", nav_process:"طريقة عملنا", nav_contact:"اتصل بنا", nav_quote:"اطلب عرض سعر",
+  hero_eyebrow:"ADANES SARL — البناء والتهيئة والعزل المائي",
+  hero_title_1:"فضاءات استثنائية", hero_title_2:"تشبهكم",
+  hero_lead:"من بناء الفيلات إلى التهيئة الداخلية والعزل المائي والتشطيبات الراقية، نرافق مشروعكم من الفكرة الأولى إلى التسليم، بجودة عالية وسرّية تامة والتزام كامل.",
+  hero_cta1:"اطلب استشارة مجانية", hero_cta2:"اكتشف خدماتنا",
+  point1_t:"جودة", point1_d:"مواد وتشطيبات راقية",
+  point2_t:"سرّية", point2_d:"احترام خصوصية زبنائنا",
+  point3_t:"التزام", point3_d:"احترام الآجال المتفق عليها",
+  services_eyebrow:"خدماتنا", services_title:"خبرة متكاملة لمشروعكم",
+  services_lead:"خدمات متكاملة تحت سقف واحد، حتى لا تضطروا للتنسيق بين حرفيين متعددين.",
+  s1_t:"بناء الفيلات والمباني", s1_d:"بناء وتجديد الفيلات والفضاءات السكنية والمهنية، من الأساسات إلى التشطيبات النهائية.",
+  s2_t:"التهيئة والديكور الداخلي", s2_d:"تصميم وتهيئة داخلية على المقاس: صالونات، مطابخ عصرية، حمّامات وفضاءات خارجية.",
+  s3_t:"العزل المائي (Étanchéité)", s3_d:"عزل الأسطح والتراسات والحمّامات ضد تسرّب المياه، بمواد معتمدة وتنفيذ مضمون.",
+  s4_t:"الألمنيوم والزجاج", s4_d:"نوافذ وأبواب وواجهات من الألمنيوم والزجاج، بقياسات دقيقة وعزل حراري وصوتي.",
+  s5_t:"الصباغة والتشطيبات", s5_d:"صباغة داخلية وخارجية وتشطيبات دقيقة تمنح فضاءاتكم مظهراً نظيفاً وراقياً.",
+  s6_t:"التكييف والكهرباء والسباكة", s6_d:"تركيب وصيانة التكييف والشبكات الكهربائية والسباكة بمعايير سلامة عالية.",
+  about_eyebrow:"من نحن", about_title:"شريككم في البناء والتهيئة",
+  about_lead:"ADANES SARL شركة متخصصة في التهيئة والبناء والعزل المائي. نجمع بين الحرفية الدقيقة والتنظيم المحكم لنسلّمكم فضاءات سكنية ومهنية راقية، دون عناء المتابعة اليومية للأشغال.",
+  about_big:"«فضاءات استثنائية تشبهكم»", about_small:"الجودة، السرّية والالتزام — قيم نضعها في كل مشروع.",
+  w1_t:"مخاطب واحد لمشروعكم", w1_d:"نتكفل بالتنسيق بين جميع الحرفيين ونتابع الأشغال من البداية إلى النهاية.",
+  w2_t:"عرض سعر واضح", w2_d:"دراسة وعرض مفصّل قبل الانطلاق، دون مفاجآت أثناء الأشغال.",
+  w3_t:"مواد مختارة بعناية", w3_d:"نشتغل بمواد ذات جودة مثبتة تناسب طبيعة كل مشروع وميزانيته.",
+  w4_t:"تسليم نظيف وفي الأجل", w4_d:"نحترم الآجال المتفق عليها ونسلّمكم فضاءً جاهزاً للاستعمال.",
+  process_eyebrow:"طريقة عملنا", process_title:"أربع خطوات نحو مشروعكم",
+  process_lead:"مسار واضح وبسيط، تعرفون فيه دائماً أين وصل مشروعكم.",
+  p1_t:"الاستماع والمعاينة", p1_d:"نستمع إلى حاجتكم ونعاين المكان لأخذ القياسات وفهم التفاصيل.",
+  p2_t:"الدراسة وعرض السعر", p2_d:"نقدّم لكم تصوراً واضحاً وعرض سعر مفصّلاً قبل أي التزام.",
+  p3_t:"التنفيذ والمتابعة", p3_d:"ننفّذ الأشغال بفرق متخصصة مع متابعة منتظمة وإخباركم بالتقدم.",
+  p4_t:"التسليم والضمان", p4_d:"نسلّمكم المشروع نظيفاً وجاهزاً، مع ضمان على الأشغال المنجزة.",
+  contact_eyebrow:"اتصل بنا", contact_title:"لنبدأ مشروعكم معاً",
+  contact_lead:"أخبرونا عن مشروعكم، وسنعود إليكم باستشارة أولى وعرض سعر دون التزام.",
+  c_phone:"الهاتف / واتساب", c_email:"البريد الإلكتروني",
+  c_note:"تابعوا آخر أشغالنا ومشاريعنا على إنستغرام، أو راسلونا مباشرة على واتساب لرد أسرع.",
+  c_whatsapp:"راسلنا على واتساب",
+  f_name:"الاسم الكامل", f_name_ph:"اسمكم", f_phone:"رقم الهاتف", f_phone_ph:"+212 ...",
+  f_service:"نوع الخدمة", f_city:"المدينة", f_city_ph:"مدينة المشروع",
+  f_msg:"تفاصيل المشروع", f_msg_ph:"صفوا لنا مشروعكم باختصار…",
+  f_send:"أرسل الطلب عبر واتساب", f_note:"بالضغط على إرسال، سيُفتح واتساب برسالة جاهزة فيها تفاصيل طلبكم.",
+  rights:"جميع الحقوق محفوظة", tagline:"فضاءات استثنائية تشبهكم",
+  services_list:["بناء فيلا / مبنى","التهيئة والديكور الداخلي","العزل المائي","الألمنيوم والزجاج","الصباغة والتشطيبات","التكييف والكهرباء والسباكة","أخرى"],
+  wa_intro:"السلام عليكم ADANES SARL، أريد طلب عرض سعر."
+},
+fr: {
+  _title:"ADANES SARL — Construction, aménagement et étanchéité", _dir:"ltr",
+  nav_services:"Nos services", nav_about:"Qui sommes-nous", nav_process:"Notre méthode", nav_contact:"Contact", nav_quote:"Demander un devis",
+  hero_eyebrow:"ADANES SARL — Aménagement, construction et étanchéité",
+  hero_title_1:"Des espaces d'exception", hero_title_2:"qui vous ressemblent",
+  hero_lead:"De la construction de villas à l'aménagement intérieur, l'étanchéité et les finitions haut de gamme, nous accompagnons votre projet de la première idée à la livraison, avec qualité, discrétion et engagement.",
+  hero_cta1:"Consultation gratuite", hero_cta2:"Découvrir nos services",
+  point1_t:"Qualité", point1_d:"Matériaux et finitions haut de gamme",
+  point2_t:"Discrétion", point2_d:"Respect total de votre vie privée",
+  point3_t:"Engagement", point3_d:"Respect des délais convenus",
+  services_eyebrow:"Nos services", services_title:"Une expertise complète pour votre projet",
+  services_lead:"Tous les corps de métier sous un même toit, sans avoir à coordonner plusieurs artisans.",
+  s1_t:"Construction de villas et bâtiments", s1_d:"Construction et rénovation de villas et d'espaces résidentiels et professionnels, des fondations aux finitions.",
+  s2_t:"Aménagement et décoration intérieure", s2_d:"Aménagement intérieur sur mesure : salons, cuisines modernes, salles de bain et espaces extérieurs.",
+  s3_t:"Étanchéité", s3_d:"Étanchéité des toitures, terrasses et salles de bain contre les infiltrations, avec des produits certifiés et une pose garantie.",
+  s4_t:"Aluminium et vitrage", s4_d:"Fenêtres, portes et façades en aluminium et verre, aux mesures exactes, avec isolation thermique et acoustique.",
+  s5_t:"Peinture et finitions", s5_d:"Peinture intérieure et extérieure et finitions soignées pour un rendu propre et raffiné.",
+  s6_t:"Climatisation, électricité et plomberie", s6_d:"Installation et entretien de la climatisation, des réseaux électriques et de la plomberie, aux normes de sécurité.",
+  about_eyebrow:"Qui sommes-nous", about_title:"Votre partenaire en construction et aménagement",
+  about_lead:"ADANES SARL est spécialisée dans l'aménagement, la construction et l'étanchéité. Nous allions savoir-faire artisanal et organisation rigoureuse pour vous livrer des espaces résidentiels et professionnels haut de gamme, sans le souci du suivi quotidien du chantier.",
+  about_big:"« Des espaces d'exception qui vous ressemblent »", about_small:"Qualité, discrétion et engagement — les valeurs de chaque projet.",
+  w1_t:"Un seul interlocuteur", w1_d:"Nous coordonnons tous les corps de métier et suivons le chantier du début à la fin.",
+  w2_t:"Un devis clair", w2_d:"Une étude et un devis détaillé avant le démarrage, sans surprises pendant les travaux.",
+  w3_t:"Des matériaux choisis avec soin", w3_d:"Nous travaillons avec des matériaux de qualité éprouvée, adaptés à chaque projet et à son budget.",
+  w4_t:"Livraison propre et dans les délais", w4_d:"Nous respectons les délais convenus et vous livrons un espace prêt à vivre.",
+  process_eyebrow:"Notre méthode", process_title:"Quatre étapes vers votre projet",
+  process_lead:"Un parcours clair et simple, où vous savez toujours où en est votre projet.",
+  p1_t:"Écoute et visite", p1_d:"Nous écoutons votre besoin et visitons les lieux pour prendre les mesures et comprendre les détails.",
+  p2_t:"Étude et devis", p2_d:"Nous vous présentons une proposition claire et un devis détaillé, avant tout engagement.",
+  p3_t:"Réalisation et suivi", p3_d:"Nos équipes spécialisées réalisent les travaux avec un suivi régulier et des comptes rendus d'avancement.",
+  p4_t:"Livraison et garantie", p4_d:"Nous vous livrons le projet propre et prêt, avec une garantie sur les travaux réalisés.",
+  contact_eyebrow:"Contact", contact_title:"Commençons votre projet ensemble",
+  contact_lead:"Parlez-nous de votre projet : nous reviendrons vers vous avec un premier avis et un devis sans engagement.",
+  c_phone:"Téléphone / WhatsApp", c_email:"E-mail",
+  c_note:"Suivez nos derniers chantiers sur Instagram, ou écrivez-nous directement sur WhatsApp pour une réponse plus rapide.",
+  c_whatsapp:"Nous écrire sur WhatsApp",
+  f_name:"Nom complet", f_name_ph:"Votre nom", f_phone:"Téléphone", f_phone_ph:"+212 ...",
+  f_service:"Type de service", f_city:"Ville", f_city_ph:"Ville du projet",
+  f_msg:"Détails du projet", f_msg_ph:"Décrivez brièvement votre projet…",
+  f_send:"Envoyer la demande via WhatsApp", f_note:"En cliquant sur envoyer, WhatsApp s'ouvrira avec un message prêt contenant les détails de votre demande.",
+  rights:"Tous droits réservés", tagline:"Des espaces d'exception qui vous ressemblent",
+  services_list:["Construction de villa / bâtiment","Aménagement et décoration intérieure","Étanchéité","Aluminium et vitrage","Peinture et finitions","Climatisation, électricité et plomberie","Autre"],
+  wa_intro:"Bonjour ADANES SARL, je souhaite demander un devis."
+},
+es: {
+  _title:"ADANES SARL — Construcción, reformas e impermeabilización", _dir:"ltr",
+  nav_services:"Servicios", nav_about:"Quiénes somos", nav_process:"Nuestro método", nav_contact:"Contacto", nav_quote:"Pedir presupuesto",
+  hero_eyebrow:"ADANES SARL — Reformas, construcción e impermeabilización",
+  hero_title_1:"Espacios excepcionales", hero_title_2:"que se parecen a usted",
+  hero_lead:"Desde la construcción de villas hasta el diseño de interiores, la impermeabilización y los acabados de alta gama, acompañamos su proyecto desde la primera idea hasta la entrega, con calidad, discreción y compromiso.",
+  hero_cta1:"Consulta gratuita", hero_cta2:"Descubrir nuestros servicios",
+  point1_t:"Calidad", point1_d:"Materiales y acabados de alta gama",
+  point2_t:"Discreción", point2_d:"Respeto total de su privacidad",
+  point3_t:"Compromiso", point3_d:"Respeto de los plazos acordados",
+  services_eyebrow:"Nuestros servicios", services_title:"Una experiencia completa para su proyecto",
+  services_lead:"Todos los oficios bajo un mismo techo, sin tener que coordinar a varios artesanos.",
+  s1_t:"Construcción de villas y edificios", s1_d:"Construcción y renovación de villas y espacios residenciales y profesionales, desde los cimientos hasta los acabados.",
+  s2_t:"Diseño y decoración de interiores", s2_d:"Interiorismo a medida: salones, cocinas modernas, baños y espacios exteriores.",
+  s3_t:"Impermeabilización", s3_d:"Impermeabilización de cubiertas, terrazas y baños contra filtraciones, con productos certificados y aplicación garantizada.",
+  s4_t:"Aluminio y cristalería", s4_d:"Ventanas, puertas y fachadas de aluminio y vidrio, a medida exacta, con aislamiento térmico y acústico.",
+  s5_t:"Pintura y acabados", s5_d:"Pintura interior y exterior y acabados cuidados para un resultado limpio y refinado.",
+  s6_t:"Climatización, electricidad y fontanería", s6_d:"Instalación y mantenimiento de climatización, redes eléctricas y fontanería, con altos estándares de seguridad.",
+  about_eyebrow:"Quiénes somos", about_title:"Su socio en construcción y reformas",
+  about_lead:"ADANES SARL está especializada en reformas, construcción e impermeabilización. Combinamos la artesanía precisa con una organización rigurosa para entregarle espacios residenciales y profesionales de alta gama, sin la preocupación del seguimiento diario de la obra.",
+  about_big:"«Espacios excepcionales que se parecen a usted»", about_small:"Calidad, discreción y compromiso: los valores de cada proyecto.",
+  w1_t:"Un solo interlocutor", w1_d:"Coordinamos todos los oficios y seguimos la obra de principio a fin.",
+  w2_t:"Un presupuesto claro", w2_d:"Estudio y presupuesto detallado antes de empezar, sin sorpresas durante la obra.",
+  w3_t:"Materiales elegidos con cuidado", w3_d:"Trabajamos con materiales de calidad contrastada, adaptados a cada proyecto y a su presupuesto.",
+  w4_t:"Entrega limpia y en plazo", w4_d:"Respetamos los plazos acordados y le entregamos un espacio listo para usar.",
+  process_eyebrow:"Nuestro método", process_title:"Cuatro pasos hacia su proyecto",
+  process_lead:"Un proceso claro y sencillo, en el que siempre sabrá en qué punto está su proyecto.",
+  p1_t:"Escucha y visita", p1_d:"Escuchamos su necesidad y visitamos el lugar para tomar medidas y entender los detalles.",
+  p2_t:"Estudio y presupuesto", p2_d:"Le presentamos una propuesta clara y un presupuesto detallado, antes de cualquier compromiso.",
+  p3_t:"Ejecución y seguimiento", p3_d:"Nuestros equipos especializados ejecutan la obra con seguimiento regular e informes de avance.",
+  p4_t:"Entrega y garantía", p4_d:"Le entregamos el proyecto limpio y listo, con garantía sobre los trabajos realizados.",
+  contact_eyebrow:"Contacto", contact_title:"Empecemos su proyecto juntos",
+  contact_lead:"Cuéntenos su proyecto y le responderemos con una primera valoración y un presupuesto sin compromiso.",
+  c_phone:"Teléfono / WhatsApp", c_email:"Correo electrónico",
+  c_note:"Siga nuestras últimas obras en Instagram o escríbanos directamente por WhatsApp para una respuesta más rápida.",
+  c_whatsapp:"Escribirnos por WhatsApp",
+  f_name:"Nombre completo", f_name_ph:"Su nombre", f_phone:"Teléfono", f_phone_ph:"+212 ...",
+  f_service:"Tipo de servicio", f_city:"Ciudad", f_city_ph:"Ciudad del proyecto",
+  f_msg:"Detalles del proyecto", f_msg_ph:"Describa brevemente su proyecto…",
+  f_send:"Enviar la solicitud por WhatsApp", f_note:"Al pulsar enviar, se abrirá WhatsApp con un mensaje listo con los detalles de su solicitud.",
+  rights:"Todos los derechos reservados", tagline:"Espacios excepcionales que se parecen a usted",
+  services_list:["Construcción de villa / edificio","Diseño y decoración de interiores","Impermeabilización","Aluminio y cristalería","Pintura y acabados","Climatización, electricidad y fontanería","Otro"],
+  wa_intro:"Hola ADANES SARL, deseo solicitar un presupuesto."
+}
+};
+
+let currentLang = "ar";
+function setLang(lang){
+  if(!I18N[lang]) lang = "ar";
+  currentLang = lang;
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = t._dir;
+  document.title = t._title;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const k = el.getAttribute("data-i18n");
+    if(t[k]) el.textContent = t[k];
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{
+    const k = el.getAttribute("data-i18n-ph");
+    if(t[k]) el.placeholder = t[k];
+  });
+  const sel = document.getElementById("serviceSelect");
+  const prev = sel.selectedIndex;
+  sel.innerHTML = t.services_list.map(s=>`<option>${s}</option>`).join("");
+  if(prev >= 0) sel.selectedIndex = prev;
+  document.querySelectorAll(".langs button").forEach(b=>{
+    b.classList.toggle("active", b.dataset.lang === lang);
+  });
+  try{ localStorage.setItem("adanes-lang", lang); }catch(e){}
+  const url = new URL(location.href);
+  url.searchParams.set("lang", lang);
+  history.replaceState(null, "", url);
+}
+document.querySelectorAll(".langs button").forEach(b=>{
+  b.addEventListener("click", ()=>setLang(b.dataset.lang));
+});
+const params = new URLSearchParams(location.search);
+let initial = params.get("lang");
+if(!initial){ try{ initial = localStorage.getItem("adanes-lang"); }catch(e){} }
+setLang(initial || "ar");
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("quoteForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const t = I18N[currentLang];
+  const fd = new FormData(this);
+  const lines = [
+    t.wa_intro, "",
+    `${t.f_name}: ${fd.get("name")}`,
+    `${t.f_phone}: ${fd.get("phone")}`,
+    `${t.f_service}: ${fd.get("service")}`,
+    fd.get("city") ? `${t.f_city}: ${fd.get("city")}` : "",
+    fd.get("message") ? `${t.f_msg}: ${fd.get("message")}` : ""
+  ].filter(Boolean);
+  window.open("https://wa.me/212607913493?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+});
+
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
