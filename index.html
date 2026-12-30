@@ -67,7 +67,7 @@ h1 .accent{background:linear-gradient(100deg,var(--blue),var(--sky));-webkit-bac
           mask:radial-gradient(farthest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));
   animation:spin 46s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.hero-logo{position:relative;width:min(380px,78vw);filter:drop-shadow(0 22px 34px rgba(0,80,130,.18))}
+.hero-logo{position:absolute;width:min(200px,40vw);filter:drop-shadow(0 22px 34px rgba(0,80,130,.18))}
 /* Sections */
 section{padding:88px 0}
 .sec-head{max-width:720px;margin-bottom:48px}
@@ -188,7 +188,8 @@ footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <img class="hero-logo" src="logo-icon.png" alt="">
+        <div class="ring"></div>
+        <img class="hero-logo" src="logo-buildings.png" alt="">
       </div>
     </div>
   </div>
