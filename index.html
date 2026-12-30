@@ -34,7 +34,7 @@ img{max-width:100%;display:block}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:22px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:12px;margin-inline-end:auto}
-.brand img{width:68px;height:68px;object-fit:contain}
+.brand img{width:76px;height:76px;object-fit:contain}
 .brand .name{font-weight:900;letter-spacing:.14em;color:var(--blue);font-size:1.25rem;line-height:1.02}
 .brand .sub{line-height:1.05;letter-spacing:.32em;color:var(--grey);font-size:.68rem;font-weight:700}
 nav.links{display:flex;gap:24px;font-weight:700;font-size:.95rem}
@@ -118,7 +118,7 @@ form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 .form-note{color:var(--muted);font-size:.88rem}
 /* Footer */
-footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
+footer{background:var(--blue-dark);color:#cfe5f2;padding-bottom:96px;padding:56px 0 30px}
 .foot{display:flex;gap:34px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .foot .brand .name{color:#fff}
 .foot a:hover{color:#fff}
@@ -130,7 +130,7 @@ footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
 .wa-float svg{width:30px;height:30px;fill:#fff}
 .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:960px){
+@media(max-width:1080px){
   .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
@@ -353,7 +353,7 @@ const I18N = {
 ar: {
   _title:"ADANES SARL — البناء، التهيئة والعزل المائي", _dir:"rtl",
   nav_services:"خدماتنا", nav_about:"من نحن", nav_process:"طريقة عملنا", nav_contact:"اتصل بنا", nav_quote:"اطلب عرض سعر",
-  hero_eyebrow:"ADANES SARL — البناء والتهيئة والعزل المائي",
+  hero_eyebrow:"البناء والتهيئة والعزل المائي",
   hero_title_1:"فضاءات استثنائية", hero_title_2:"تشبهكم",
   hero_lead:"من بناء الفيلات إلى التهيئة الداخلية والعزل المائي والتشطيبات الراقية، نرافق مشروعكم من الفكرة الأولى إلى التسليم، بجودة عالية وسرّية تامة والتزام كامل.",
   hero_cta1:"اطلب استشارة مجانية", hero_cta2:"اكتشف خدماتنا",
@@ -397,7 +397,7 @@ ar: {
 fr: {
   _title:"ADANES SARL — Construction, aménagement et étanchéité", _dir:"ltr",
   nav_services:"Nos services", nav_about:"Qui sommes-nous", nav_process:"Notre méthode", nav_contact:"Contact", nav_quote:"Demander un devis",
-  hero_eyebrow:"ADANES SARL — Aménagement, construction et étanchéité",
+  hero_eyebrow:"Aménagement, construction et étanchéité",
   hero_title_1:"Des espaces d'exception", hero_title_2:"qui vous ressemblent",
   hero_lead:"De la construction de villas à l'aménagement intérieur, l'étanchéité et les finitions haut de gamme, nous accompagnons votre projet de la première idée à la livraison, avec qualité, discrétion et engagement.",
   hero_cta1:"Consultation gratuite", hero_cta2:"Découvrir nos services",
@@ -441,7 +441,7 @@ fr: {
 es: {
   _title:"ADANES SARL — Construcción, reformas e impermeabilización", _dir:"ltr",
   nav_services:"Servicios", nav_about:"Quiénes somos", nav_process:"Nuestro método", nav_contact:"Contacto", nav_quote:"Pedir presupuesto",
-  hero_eyebrow:"ADANES SARL — Reformas, construcción e impermeabilización",
+  hero_eyebrow:"Reformas, construcción e impermeabilización",
   hero_title_1:"Espacios excepcionales", hero_title_2:"que se parecen a usted",
   hero_lead:"Desde la construcción de villas hasta el diseño de interiores, la impermeabilización y los acabados de alta gama, acompañamos su proyecto desde la primera idea hasta la entrega, con calidad, discreción y compromiso.",
   hero_cta1:"Consulta gratuita", hero_cta2:"Descubrir nuestros servicios",
