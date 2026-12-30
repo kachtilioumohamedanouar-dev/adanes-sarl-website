@@ -60,7 +60,10 @@ h1 .accent{background:linear-gradient(100deg,var(--blue),var(--sky));-webkit-bac
 .hero-points{display:flex;gap:26px;flex-wrap:wrap;margin-top:40px}
 .hero-points div{font-weight:800;color:var(--blue-dark);font-size:.96rem}
 .hero-points span{display:block;color:var(--muted);font-weight:600;font-size:.86rem}
-.hero-visual{position:relative;display:grid;place-items:center}
+.hero-visual{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.logo-word{margin-top:18px;text-align:center;line-height:1.15}
+.logo-word .lw-name{font-weight:900;letter-spacing:.22em;color:var(--blue);font-size:clamp(1.5rem,5vw,2.1rem)}
+.logo-word .lw-sub{letter-spacing:.6em;color:var(--grey);font-weight:800;font-size:.8rem;margin-top:4px}
 .ring{width:min(430px,88vw);aspect-ratio:1;border-radius:50%;position:relative;
   background:conic-gradient(from 210deg,var(--grey) 0 38%,transparent 38% 44%,var(--cyan) 44% 82%,transparent 82% 88%,var(--blue) 88% 100%);
   -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));
@@ -141,6 +144,14 @@ footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
   section{padding:64px 0}
 }
 @media(max-width:560px){
+  .nav{gap:10px;flex-wrap:wrap}
+  .brand img{width:40px;height:40px}
+  .langs button{padding:4px 9px;font-size:.75rem}
+  .hero{padding:36px 0 48px}
+  h1{font-size:1.9rem}
+  .ring{width:min(300px,80vw)}
+  .hero-logo{width:min(140px,38vw)}
+  .hero-points{gap:16px;margin-top:26px}
   .grid,.steps,.form-row{grid-template-columns:1fr}
   .brand .name{font-size:1.05rem}
   .nav .btn{display:none}
@@ -188,8 +199,8 @@ footer{background:var(--blue-dark);color:#cfe5f2;padding:56px 0 30px}
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <div class="ring"></div>
-        <img class="hero-logo" src="logo-buildings.png" alt="">
+        <div style="position:relative;display:grid;place-items:center"><div class="ring"></div><img class="hero-logo" src="logo-buildings.png" alt=""></div>
+        <div class="logo-word"><div class="lw-name">ADANES SARL</div><div class="lw-sub">DECOR</div></div>
       </div>
     </div>
   </div>
